@@ -1,75 +1,43 @@
-# Repositorio base del Curso de Introducción a React.js en Platzi
+# Curso de React: lista de TODOs
 
-¡Hola, Platzinauta!
+Aplicación de tareas pendientes (TODOs) que hice durante el Curso de Introducción a React.js de Platzi.
 
-En este repositorio encontrarás el código de todas las clases del [Curso de Introducción a React.js](https://platzi.com/reactjs). Para empezar solo debes clonar este repositorio (`git clone`), instalar sus dependencias (`npm i`) y ejecutar la aplicación (`npm start`).
+**Demo:** https://yasminmontoya.github.io/CursoReact
 
-La rama principal contiene el código con el que eempezamos el curso. En las demás ramas encontrarás el código de las siguientes clases y finalmente el deploy de la aplicación.
+## Funcionalidades
 
-¡Mucha suerte aprendiendo React! #NuncaParesDeAprender
+- Crear, completar y eliminar tareas.
+- Buscar tareas.
+- Contador de tareas completadas.
+- Las tareas se guardan en `localStorage`.
+- Estados de carga, error y lista vacía.
+- Formulario para crear tareas dentro de un modal (React Portals).
 
-## Getting Started with Create React App
+## Lo que practiqué
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Componentes y props, `useState`, `useEffect`, custom hooks, `useContext` para el estado global, React Portals y deploy en GitHub Pages.
 
-## Available Scripts
+## Tecnologías
 
-In the project directory, you can run:
+React 18 · JavaScript · CSS · Create React App · GitHub Pages
 
-### `npm start`
+## Cómo ejecutarlo
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```bash
+npm install
+npm start
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Abre `http://localhost:3000/`.
 
-### `npm run build`
+## Scripts
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+| Comando | Qué hace |
+|---|---|
+| `npm start` | Inicia el servidor de desarrollo |
+| `npm run build` | Genera la versión de producción en `build/` |
+| `npm run deploy` | Publica `build/` en GitHub Pages |
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Autora
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Yasmin Montoya · [GitHub](https://github.com/yasminmontoya)
